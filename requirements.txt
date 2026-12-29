@@ -1,0 +1,4 @@
+telethon
+qrcode
+pillow
+huggingface_hub
